@@ -11,7 +11,6 @@ To build a fully automated pipeline capable of processing raw data, performing c
 | Layer | Technology | Purpose in Project |
 | :--- | :--- | :--- |
 | Orchestration | Python (`subprocess`) | Manages the sequential execution of all pipeline steps and handles environment-specific setup/cleanup. |
-
 | Data Generation (E) | Python (`pandas`, `Faker`) | Generates 10,000 synthetic e-commerce transactions into a raw CSV file. |
 | Initial Processing | PySpark / SparkSQL | Demonstrates ability to use distributed computing for scalable, performant ETL (though replaced by dbt/DuckDB for final modeling simplicity). |
 | Data Warehouse (L) | DuckDB | Used as the high-performance, serverless analytical database to read the raw CSV and store the modeled tables. |
