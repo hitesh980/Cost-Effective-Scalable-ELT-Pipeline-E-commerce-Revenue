@@ -1,0 +1,14 @@
+# Core Data Science and Generation
+pandas
+numpy
+faker
+
+# Data Transformation and Modeling
+pyspark
+dbt-duckdb
+
+# Visualization and Dashboard
+streamlit
+plotly
+matplotlib
+seaborn

@@ -1,0 +1,16 @@
+my_pipeline_models:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      # CRITICAL FIX: The path must be defined for the 'dev' environment
+      path: './dbt_local.duckdb' 
+      threads: 4 
+
+    prod:
+      type: duckdb
+      path: prod.duckdb
+      threads: 4
+
+  # Ensure target is explicitly set to 'dev'
+  target: dev
